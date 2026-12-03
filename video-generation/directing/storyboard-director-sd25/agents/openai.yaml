@@ -1,0 +1,5 @@
+interface:
+  display_name: "分镜导演·SD25双重优化"
+  short_description: "分镜、剧本大纲与画面提示词的导演化和 Seedance 2.5 双重优化"
+policy:
+  allow_implicit_invocation: true

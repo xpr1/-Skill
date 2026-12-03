@@ -1,0 +1,1702 @@
+{
+  "backup_date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "scope": "Seedance 2.0, Seedance 2.5, director skills and original variants",
+  "source_file_count": 242,
+  "files": [
+    {
+      "source_group": "seedance-20",
+      "source_relative": ".gitattributes",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/.gitattributes",
+      "bytes": 351,
+      "sha256": "c66bb4ac17eb21787db45305ff8f6c5b1f94592072c51fb76117aee660bcee8d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": ".github/CODEOWNERS",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/.github/CODEOWNERS",
+      "bytes": 837,
+      "sha256": "3ba15c3b9f2ba6a798d3abc234c48bd09b2ba43c6303a7f27989c6ec0b5a9d34"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": ".github/workflows/source-freshness-review.yml",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/.github/workflows/source-freshness-review.yml",
+      "bytes": 8060,
+      "sha256": "8b06df0622a1c39b0037dd69c0e8ad66843a1c1117baf0bb7a514d350796c850"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": ".github/workflows/validate-skills.yml",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/.github/workflows/validate-skills.yml",
+      "bytes": 3607,
+      "sha256": "1777bc47e8b06be3214403006a96123a32cde49daeb107db834bea79e07b84cc"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": ".gitignore",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/.gitignore",
+      "bytes": 460,
+      "sha256": "7324700206d6d050a5995f3dd8da94ece28b4aed30c1a2b60651d6cb7f447848"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "agents/openai.yaml",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/agents/openai.yaml",
+      "bytes": 381,
+      "sha256": "59d717802c877158bd37c820a14f8c172dacbabeb217b4b96de0aac3f254e5e8"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/fonts/BodoniModa-Italic[opsz,wght].ttf",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/fonts/BodoniModa-Italic[opsz,wght].ttf",
+      "bytes": 176300,
+      "sha256": "dfff1619f8f6871c6372f8855b67211f9a73b4e93d45aca868cd8f46a48622de"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/fonts/BodoniModa[opsz,wght].ttf",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/fonts/BodoniModa[opsz,wght].ttf",
+      "bytes": 162104,
+      "sha256": "550f5e34ee0a828d7941b1fe9bc58b34e5260d3f33a61532e6d0a0114e79a5cf"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/fonts/OFL.txt",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/fonts/OFL.txt",
+      "bytes": 4400,
+      "sha256": "931dfe2e0cd3c9443295f5c1d754b8a8403bf060df50c1d5900267ade83d0046"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/hero-cinematic.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/hero-cinematic.png",
+      "bytes": 2509263,
+      "sha256": "c33f8a7a37363f65c02b225e5c480207f779e2c24b66caac9d7aad6a8bd4bc57"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/hero-command-center.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/hero-command-center.png",
+      "bytes": 1817913,
+      "sha256": "8dec12f851de96a8ff80b6921b350a1dbbf63190fb9f3b9a9969d150e27dc90b"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/hero-dark.svg",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/hero-dark.svg",
+      "bytes": 41761,
+      "sha256": "32fce181085545e2da45ee397e575c48c8c0ebd18704a7cba1c38876ea1d3b98"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/hero-global-filmmaker-mode.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/hero-global-filmmaker-mode.png",
+      "bytes": 2113931,
+      "sha256": "d7a2a5d22242d93d2c24a9cb6c595bced719790e8a2fbcc381c41e8de38cc851"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/hero-light.svg",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/hero-light.svg",
+      "bytes": 41761,
+      "sha256": "262653585c6658bdfdd0afb593b2f7d4c4056a8a14ab544cdb14e8e7876796f8"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/infographic-cdn-delivery-map.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/infographic-cdn-delivery-map.png",
+      "bytes": 1521314,
+      "sha256": "5971640e486c46e0186344c4c255e77260858a382ce19f6ef5b62f4c229c1326"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/infographic-production-delivery.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/infographic-production-delivery.png",
+      "bytes": 1594632,
+      "sha256": "42a6ea7cb3aebb1daa06a0664625b0d07254ac62c70dcd6ba3b68bc36ed0a379"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/infographic-professional-qc-stack.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/infographic-professional-qc-stack.png",
+      "bytes": 1517597,
+      "sha256": "44dd738ccccc570c799231b3a697d2bad118526e4fa13cf2c005186a079b6d6a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/infographic-reference-role-map.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/infographic-reference-role-map.png",
+      "bytes": 1739416,
+      "sha256": "0dcfafaff22cd405a1d54e578332f61e1bb943defe5c30348ed14353556fc7f8"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/infographic-skill-capabilities.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/infographic-skill-capabilities.png",
+      "bytes": 1602137,
+      "sha256": "08d5c56a1f2089c2ac16150b1fda7d750bef01ffbb1f82a24ac246a2c4371872"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/masthead-outlines.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/masthead-outlines.json",
+      "bytes": 40961,
+      "sha256": "9858ef47c60e93202aac6c5a1df92487b399e348e802a69acfef041d9ed24e8a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/skill-map-cinematic.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/skill-map-cinematic.png",
+      "bytes": 2237215,
+      "sha256": "a61c488fe25f32a8efdaa96a945fcfbf95aea0770e9451eb8ce631ac80bb773e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/skill-map.svg",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/skill-map.svg",
+      "bytes": 14081,
+      "sha256": "2888e5a949bbfb3202f52a30e4c38682651299f5e2c9dbb9cc36bcea8c8f9e80"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "assets/skill-os-infographic.png",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/assets/skill-os-infographic.png",
+      "bytes": 2030910,
+      "sha256": "970cb3bf67ebf5e208e0baf6b09fd647410a9bfd5be6d8c5cb802df75e43843d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "CHANGELOG.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/CHANGELOG.md",
+      "bytes": 59626,
+      "sha256": "b7409f5a949bf83a3f02b6bb1623e7d902c8a15891e9f6268b580088a4dbf96a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "data/community-patterns.seedance-2026-05-30.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/data/community-patterns.seedance-2026-05-30.json",
+      "bytes": 10856,
+      "sha256": "f65e6c9b3a71c901cd6c01ec77e7fa9edb09c84fa479e8822dd3b1fee6728695"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "data/generation-runs.example.jsonl",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/data/generation-runs.example.jsonl",
+      "bytes": 770,
+      "sha256": "7efe83ec24ef912747c4a7dbd048ca94d6029daa1f7e42df62af26ba5174c377"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "data/sources.seedance-2026-05-30.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/data/sources.seedance-2026-05-30.json",
+      "bytes": 28702,
+      "sha256": "89210eab4dc9bf9127aa2fae2a5fd32860aec4ab1093f34b3db7f6345850a128"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/frontend-redesign.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/frontend-redesign.md",
+      "bytes": 3854,
+      "sha256": "34d7474900aa22e141a38dd6392e8d6077d5e4fc07af7a1e82942da8f98e1264"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/QUICKSTART.es.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/QUICKSTART.es.md",
+      "bytes": 6379,
+      "sha256": "a2207d59dafcd73606d82f2e664518260fb234e05a8b2a50f3837c92d6016002"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/QUICKSTART.ja.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/QUICKSTART.ja.md",
+      "bytes": 7880,
+      "sha256": "4f27b871f92ec803a041083c97d854d95e74cd6dc9bd9d63217af124484afcd4"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/QUICKSTART.ko.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/QUICKSTART.ko.md",
+      "bytes": 7091,
+      "sha256": "978855a3e22a15051312e8da51be4037b6f752747189aceed0b9a308dfdd2d85"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/QUICKSTART.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/QUICKSTART.md",
+      "bytes": 5696,
+      "sha256": "43fd18d2d24b3fe4e019dcbc5196a9a0f95a6bca14a304d8607b8a77a5267782"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/QUICKSTART.ru.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/QUICKSTART.ru.md",
+      "bytes": 9502,
+      "sha256": "8ff8ab6af79735f74608264d372a754fd83da4f0354a04e88136ac673690ecbb"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/QUICKSTART.zh.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/QUICKSTART.zh.md",
+      "bytes": 5743,
+      "sha256": "0978651b29afe859bcb8871fd0adb5d9efb031b28046539e5b9c977f5f011803"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/README.ja.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/README.ja.md",
+      "bytes": 2751,
+      "sha256": "c776443e8bc31632cabbeaad8af823bbfd3aea8d87af13078d29397ab0466fde"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/README.ko.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/README.ko.md",
+      "bytes": 2792,
+      "sha256": "bfd756eab1179e7d26aa439aba50824152fafb93d5ecec63963c37ba0c512634"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/README.zh.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/README.zh.md",
+      "bytes": 2312,
+      "sha256": "623862d0aa819fa0a3fabe42f1f604219ec8305c40d41d50f784d7a2455c5299"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/RELEASE_v6.2.0.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/RELEASE_v6.2.0.md",
+      "bytes": 2357,
+      "sha256": "eb6e003ace45ae20f1daeec597c57454e99c863dddfc1dbd5a2d0e9f2ed963d3"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/RELEASE_v6.3.0.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/RELEASE_v6.3.0.md",
+      "bytes": 3051,
+      "sha256": "2e41f7f30862eacfffeb43d4436577c6ba78ec0db39b6a4aa23834d6e3bb69c7"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/RELEASE_v6.4.0.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/RELEASE_v6.4.0.md",
+      "bytes": 3636,
+      "sha256": "a973a35255d7431d2e12d4c253aaf074d5f8fa893efba6586557e51daaadc2fb"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/RELEASE_v6.5.0.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/RELEASE_v6.5.0.md",
+      "bytes": 3159,
+      "sha256": "746d31831a5f8841ad6ffb159b8f7ea4dab3d4b03dc07e6bee0db60cb13ce344"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/RELEASE_v6.6.0.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/RELEASE_v6.6.0.md",
+      "bytes": 3297,
+      "sha256": "b8287f2f70081e6520b52ec9d12c15b97dc2cba4fd0828d7028911ecc47a1bb3"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/RELEASE_v6.7.0.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/RELEASE_v6.7.0.md",
+      "bytes": 6931,
+      "sha256": "4875a50b7beea7cd495f36da55125352263a37044258bcbac090d6fcc39badf8"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/v6-release-readiness.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/v6-release-readiness.md",
+      "bytes": 1216,
+      "sha256": "34de7cc46b4719210c5f3fc3422bad01bbd1e4e95c8b8a8585b9c77cf657926c"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "docs/V7_INTEGRATION_REVIEW.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/docs/V7_INTEGRATION_REVIEW.md",
+      "bytes": 14743,
+      "sha256": "6f87e6fd5e0a21193d2a7b10f640fefd5436bcc992cd623f72bcc705cdc307ac"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "evals/eval-run-ledger.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/evals/eval-run-ledger.md",
+      "bytes": 1598,
+      "sha256": "1db2d0103b227a6c2105757562f98db1a2f74ca8fc6d963584f3ddf32d39a2d7"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "evals/evals.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/evals/evals.json",
+      "bytes": 160883,
+      "sha256": "2338346ceb26a2e26ef2e7ec8ad77c9be86eab85cbdb0094addfa6f294f7410f"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "evals/generation-benchmark.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/evals/generation-benchmark.json",
+      "bytes": 1185,
+      "sha256": "33971ae53920a342b2d94a277a71ba19fcee82637233feb76d4defdca1772340"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "evals/prompt-architecture-stress.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/evals/prompt-architecture-stress.json",
+      "bytes": 39072,
+      "sha256": "383db20573cc1c511edf412da33de61ce5a4e86460b0d1466c661000e9cb9258"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/golden-prompts/compact-i2v.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/golden-prompts/compact-i2v.md",
+      "bytes": 834,
+      "sha256": "d8b0955082800f7eac65786cce85fcd0d8480aea793f5b10e53fdf9db0702bc4"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/golden-prompts/continuation-observed-deviation.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/golden-prompts/continuation-observed-deviation.md",
+      "bytes": 967,
+      "sha256": "b150b8b302325c934c0c0cec31555c8945b23ac285a69a18e66a080468299fa2"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/golden-prompts/dense-2d-storyboard.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/golden-prompts/dense-2d-storyboard.md",
+      "bytes": 1011,
+      "sha256": "c5bdfc017f1acc97bea9c5a7302e753522959abd09a650fba4ee7e0111ed30bb"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/golden-prompts/first-last-frame-transition.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/golden-prompts/first-last-frame-transition.md",
+      "bytes": 897,
+      "sha256": "17d9dee4dd11d341ff0626dd17fb38b1df80e8934ada76836ab20c87e7fe253e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/golden-prompts/phased-single-take.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/golden-prompts/phased-single-take.md",
+      "bytes": 862,
+      "sha256": "a6dcf3714ca73ffe63d9672200f6de859b9acd29a73d8e29a490f7ea7147f6ec"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/golden-prompts/r2v-role-isolation.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/golden-prompts/r2v-role-isolation.md",
+      "bytes": 986,
+      "sha256": "43f8fb5d0dab3f2a43b6d8f65db69ca5b4ce1efe3ed793535aa3f906cf08f3f8"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/golden-prompts/sequence-continuation.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/golden-prompts/sequence-continuation.md",
+      "bytes": 1074,
+      "sha256": "f262fca98a8cdd30f8e3aa14849df6839aeae9a9963a2623b81c846073b3c54d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/golden-prompts/video-edit-one-layer.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/golden-prompts/video-edit-one-layer.md",
+      "bytes": 843,
+      "sha256": "f803c31431f6510a9be56e890367cec29a44071382873bd18ca8b2ed6fd05d74"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-airport-arrival/clip-01-contract.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-airport-arrival/clip-01-contract.json",
+      "bytes": 1003,
+      "sha256": "0ee83fdb8e09d7fd5cb6df8754e2fd056876242e7d2a925612c988ea4ecb957f"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-airport-arrival/clip-01-prompt.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-airport-arrival/clip-01-prompt.md",
+      "bytes": 608,
+      "sha256": "1bb3a0ac260258a5b69a910c5c324d372ff7c6a418de7a41a2b32d6f1bfb2328"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-airport-arrival/clip-01-take-review.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-airport-arrival/clip-01-take-review.json",
+      "bytes": 786,
+      "sha256": "98f8c39a1350865c49dcc6cc3c06771aa98a50a15b1028da650ffada4206892d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-airport-arrival/clip-02-continuation-contract.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-airport-arrival/clip-02-continuation-contract.json",
+      "bytes": 1056,
+      "sha256": "df28923af8463681a1bdcf977c6fae8bd855c42aecaf965ee168cae7a385f4e1"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-airport-arrival/clip-02-prompt.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-airport-arrival/clip-02-prompt.md",
+      "bytes": 725,
+      "sha256": "2f254d810a527b5a77969fe123a99be619ad8a8f45270237ab15e67c63a8e596"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-airport-arrival/project-state.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-airport-arrival/project-state.json",
+      "bytes": 16479,
+      "sha256": "853a67e05f5d4652c84824e497e1ddce4feb78f8468f4ed169dfca3e8d59116e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-airport-arrival/sequence-plan.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-airport-arrival/sequence-plan.md",
+      "bytes": 1759,
+      "sha256": "af209f69e8758d794ea545d5697b11e4671fd75b231007dd599e53b72df7133e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-observed-deviation/project-state-after.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-observed-deviation/project-state-after.json",
+      "bytes": 6356,
+      "sha256": "5eace6526abab02b539d6777e7e7f622cf28f2801caeb3d51fb11d520d253fe1"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-observed-deviation/project-state-before.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-observed-deviation/project-state-before.json",
+      "bytes": 7127,
+      "sha256": "877550a18c36f84a77ba281c0ef32898da4481e6d33d28f5ad8205f3960a2a14"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/sequence-observed-deviation/take-review.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/sequence-observed-deviation/take-review.json",
+      "bytes": 717,
+      "sha256": "df61ebf2ff93d205803500038c92d79413868d121b0f558cd5564f7ba9e7f1f7"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/standalone-clip/project-state.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/standalone-clip/project-state.json",
+      "bytes": 3191,
+      "sha256": "0e14c926f6ce8645208588eb8539b225c713f2ab65bb39d09461d824e463391d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "examples/standalone-clip/prompt.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/examples/standalone-clip/prompt.md",
+      "bytes": 338,
+      "sha256": "beb2b55de1739f391f20f94c4e65dadc992e16b114fc59a8809f1dc6358d7700"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "LICENSE",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/LICENSE",
+      "bytes": 1085,
+      "sha256": "c84a6216f6e006b4e4a65e9d056837a61ee9c4ca79f43f386df2992bc690a7f6"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "README.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/README.md",
+      "bytes": 42478,
+      "sha256": "1ff02e48c2642bbe69a6803e0beaaea57ddfc3a181ae57a73a5c9eeaabb04c26"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/2d-anime-grammar.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/2d-anime-grammar.md",
+      "bytes": 3859,
+      "sha256": "b1d5c20b9322375e957bd8e6624acd818e4fc5691fd2b3d91d67a9f03da3fa84"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/agent-compatibility.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/agent-compatibility.md",
+      "bytes": 12329,
+      "sha256": "562e7e61e939adc967d64456f894d24c896074a2c7512810a7d6bd9c61b6e33e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/allocation-model.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/allocation-model.md",
+      "bytes": 3545,
+      "sha256": "20b9d548ea1e6301f6e2568ee9f0d40907857e64b96ed9995c6943dd8ac049a2"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/anti-slop-lexicon.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/anti-slop-lexicon.md",
+      "bytes": 4889,
+      "sha256": "d92d0e460e911d77258454814f3d1ac6744bc5b3ec486d01b1ecb5f66d5a39f1"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/api-status.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/api-status.md",
+      "bytes": 20548,
+      "sha256": "f2c3a7ea07ea3a2e6b4ec2b71e2c16ebea0193d69cc89d07c3d0e0a79cc11246"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/api-workflow.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/api-workflow.md",
+      "bytes": 6512,
+      "sha256": "ae23c09fe2acf7327cf6420086fb9337d36e7eef3fc26b673728e47e095d8e19"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/aspect-ratio-delivery.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/aspect-ratio-delivery.md",
+      "bytes": 2627,
+      "sha256": "546cd0a2bbff1370073237595dc73427188e0d3cda88d5b958a9a5ccda0ccd8a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/audio-guide.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/audio-guide.md",
+      "bytes": 9550,
+      "sha256": "b526fb931b305117af6209808275885ed425f874c24f1e8103420c079c556b0d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/audio-post-delivery.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/audio-post-delivery.md",
+      "bytes": 2281,
+      "sha256": "b0b4fd9767be70b3348a13885f65eab6a6d43401006995d73688008cc890859e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/capability-map.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/capability-map.md",
+      "bytes": 5623,
+      "sha256": "68be657ccdb5a4a50483aaee7bcbe3261e044e3368c228f234ad116d09630f4f"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/cinematography-shot-language.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/cinematography-shot-language.md",
+      "bytes": 5836,
+      "sha256": "e7c0b99d06e856831d5389587bc0c11bb3bbadf3a3a860f4b6ee6b467876b140"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/color-pipeline-aces.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/color-pipeline-aces.md",
+      "bytes": 3087,
+      "sha256": "b2cf31d028c3f8dccecf7bc91ee7b56b590be310742dccd74093673b6ee0ee9f"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/community-source-methodology.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/community-source-methodology.md",
+      "bytes": 2445,
+      "sha256": "476f4b589f0d0b18257128c0306a94b48ea1389064c87f3589b46fcd03d4a644"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/continuation-handoff.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/continuation-handoff.md",
+      "bytes": 4997,
+      "sha256": "b8afd983b3a2293000b8a406d48a26e0e952f6385dadc2bbc211056479b50610"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/continuity-qc.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/continuity-qc.md",
+      "bytes": 1215,
+      "sha256": "1199e0233292743e3d36298d371b977dba1cbd8c2859dae93cdd955198516150"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/delivery-qc.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/delivery-qc.md",
+      "bytes": 2740,
+      "sha256": "c343504fa3ba5e0ded21e58c8481808b2f89547b6e575f750650760481524bb8"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/dense-storyboard-mode.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/dense-storyboard-mode.md",
+      "bytes": 1445,
+      "sha256": "56f5fb1ee320336d3eb09dc0792dcd4d643a048c4efd72dae19ecf92b8556d43"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/directing-engine-genre-library.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/directing-engine-genre-library.md",
+      "bytes": 32951,
+      "sha256": "db2f48fe8a215bb93202c87f223e50f7b38e70dd0d6c318ef49b4bd89ee45ff2"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/directing-engine.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/directing-engine.md",
+      "bytes": 19870,
+      "sha256": "754b3cbd9ccb094e61eb6c7025aec1e1c8e4adc09f1db82de005937a85466ca4"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/eval-rubric.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/eval-rubric.md",
+      "bytes": 1248,
+      "sha256": "ebde922cda2ac9c9a0efa6a5f73e0ca06a2493dd5644817a2845b4b5b5da06ec"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/event-density.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/event-density.md",
+      "bytes": 1047,
+      "sha256": "181d3bcf36f6f79a5c28d7b5e22d9ebe6d6c72c05c2814b3474ffbc8de49ee87"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/examples-by-mode.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/examples-by-mode.md",
+      "bytes": 7010,
+      "sha256": "32cd7be32cc0c5f307fb839ea38292c375214da357b63db398dbd15fc5a10f49"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/failure-atlas.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/failure-atlas.md",
+      "bytes": 1521,
+      "sha256": "9a1cf6d7fdb6be98ae744317632f461702952e36e2aeee909389306b3b86c139"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/field-observed-tips.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/field-observed-tips.md",
+      "bytes": 3010,
+      "sha256": "179a1f081442667c48d80322db53b24cc9ba8e3d28862e4cf294dbff0a07cc7b"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/filter-vocab.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/filter-vocab.md",
+      "bytes": 2122,
+      "sha256": "21dd32fad88ec88d0afb7df197121bcf01ce6206a2e32a61cca0d20f41984f1e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/first-last-frame-guide.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/first-last-frame-guide.md",
+      "bytes": 5240,
+      "sha256": "0adf140c85774c963b4011a1035ded6eda811448f85f1c6426a0713dd6d8fa7d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/frontend-design-system.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/frontend-design-system.md",
+      "bytes": 9177,
+      "sha256": "4e0e9e3647ebf94c275cf4d5778d1f6fdf978f9ea8b214e68ece1482c533983d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/genre-guides.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/genre-guides.md",
+      "bytes": 2603,
+      "sha256": "5c30b790dfac5c3907c2759571c17af51dd48ce94e4e5a3c6b4071c204018dff"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/i2v-guide.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/i2v-guide.md",
+      "bytes": 2714,
+      "sha256": "f006ba4ee7ac4f99fe30317e4711f863aa5f3ee88f1e9c4231285ce640f46dbe"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/intent-vs-precision.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/intent-vs-precision.md",
+      "bytes": 632,
+      "sha256": "c9e03e58c35768950a8fb593b512416ecb972b0d91c7580adcfbc33e78d67363"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/interview-starters.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/interview-starters.md",
+      "bytes": 6820,
+      "sha256": "8223c3efccd860ef69e7b529cdaf56f82d7ad17c8e0a85fe8aff3bbbafd90af9"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/json-schema.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/json-schema.md",
+      "bytes": 3256,
+      "sha256": "d937777e1315e808b188ff69e0a0749175f1ad43deffb7a6d85f7d826b50ac64"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/README.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/README.md",
+      "bytes": 1808,
+      "sha256": "134fb47528ceaccdb82f4afae885de83842d7aae33f6f2c9a351452b36808fd2"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-antislop-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-antislop-original.md",
+      "bytes": 13695,
+      "sha256": "fe2c9e766ef6ae18a4fa7b240a7b33c7cadd1f6dc0d1061a348cf92a2a7fdd34"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-audio-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-audio-original.md",
+      "bytes": 16664,
+      "sha256": "7f6a27a274a961e099d662d01a52dfe2409df8fb93b215690b9d01fbe60ba251"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-copyright-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-copyright-original.md",
+      "bytes": 13479,
+      "sha256": "9d395a363523d47e8d48dc6d24dfc3b49e30bf106a9153f99155fc838118130d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-examples-zh-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-examples-zh-original.md",
+      "bytes": 8532,
+      "sha256": "31441084a6f7b844c7d98ea49419ec464bea4b12f60c64bfd8df6dd2a688ac11"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-filter-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-filter-original.md",
+      "bytes": 28770,
+      "sha256": "c687a554a526897e71caac5511812c027d9a881060e0c23cb820c0c518e02872"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-pipeline-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-pipeline-original.md",
+      "bytes": 3544,
+      "sha256": "dd96c3d95479e0c3aa3effe1fdccaba5899a844eb936f27e7f34c0792dd2520f"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-recipes-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-recipes-original.md",
+      "bytes": 4089,
+      "sha256": "8273d362d636d1fb4e8e736cf4b356c88e09cc5d1a7b60d07079a5dfade75a16"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-vocab-es-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-vocab-es-original.md",
+      "bytes": 14686,
+      "sha256": "01ffe5ab44fe518abede5a224b9d5a0b58e412443cdff9c279dd1716dc761797"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-vocab-ja-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-vocab-ja-original.md",
+      "bytes": 20067,
+      "sha256": "1fe758f5bdbf7c569cb8bca83e28b23da9225aa2063ba1c93bff696d4fb8c46b"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-vocab-ko-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-vocab-ko-original.md",
+      "bytes": 18968,
+      "sha256": "6b8855c1d5c6a7f3d6c78d011441190c0a95713fac5cccc3c96a8e0107083d0e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-vocab-ru-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-vocab-ru-original.md",
+      "bytes": 27850,
+      "sha256": "20a19cf7d193dbc8ff6814cd90b8d4efe912fe4444c135d191b5d971c3a9aeab"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/seedance-vocab-zh-original.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/seedance-vocab-zh-original.md",
+      "bytes": 20989,
+      "sha256": "6076d032a67a3e8ca1cc2a74a46bd7a989b672e49e260c2e9a14401a5ec212fc"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-antislop.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-antislop.md",
+      "bytes": 1531,
+      "sha256": "90e4ace99251d471f01349912a084a237ffaa7e67ca826927c3d530a3bd48ca6"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-audio.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-audio.md",
+      "bytes": 1595,
+      "sha256": "fc868ad4969df1a8ed37e339e7504fc709488ad2cd2ac9b061338406b8621bec"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-copyright.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-copyright.md",
+      "bytes": 2017,
+      "sha256": "1b31d30fd3f81cfaa0800a42048f1e44e31ceb7711c68264736886e8a429ca35"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-examples-zh.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-examples-zh.md",
+      "bytes": 1391,
+      "sha256": "7458b57a3e57de858837c3fe280df260e043e1d44ec5575cbddb9e347bcd1e52"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-filter.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-filter.md",
+      "bytes": 1686,
+      "sha256": "e44b3ac307a7e7801f4624058d569512114c3c8066dd00f96a45d04d3ee9b074"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-es.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-es.md",
+      "bytes": 1392,
+      "sha256": "2069c674080ba94ddf8fdb95594097005d2b00c32c2d394670ea3094c4fb8700"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-ja.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-ja.md",
+      "bytes": 1378,
+      "sha256": "8777e13858afda5f30ed424a4b9dba593f9cf611e8f908bb84d9729dd8addef2"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-ko.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-ko.md",
+      "bytes": 1366,
+      "sha256": "5140e58cee8b027b6036ac10d1bb15e9ec9690aef051e0c7f37f32a3fb1de13a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-ru.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-ru.md",
+      "bytes": 1372,
+      "sha256": "72221ca5cf51187d83d68e0bf77875a9191792d58a6e05e9febfd07bf0d17586"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-zh.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/migrated/v5.2-legacy-skill-bodies/seedance-vocab-zh.md",
+      "bytes": 1373,
+      "sha256": "d8abf1e45b8464efefd2c1496186e572aa96c5fbe9429b628ecf88a7a7a70826"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/model-mechanics.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/model-mechanics.md",
+      "bytes": 7054,
+      "sha256": "d703f2ab7d756d0ed1c0bb82017dd71dfd1fd0ecf2cebcf76c8378f25a9d2ff4"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/model-name-map.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/model-name-map.md",
+      "bytes": 9068,
+      "sha256": "8558a955ce122d542e3778526f6ba28bc5ff8f224112d23ece3074f17e5693fe"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/multilingual-community-examples.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/multilingual-community-examples.md",
+      "bytes": 11340,
+      "sha256": "60b4378ced62e5e90942c0446156fe0f40a9e7a1c999860bdbdb310e8196e2e2"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/multishot-grammar.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/multishot-grammar.md",
+      "bytes": 4166,
+      "sha256": "9bab2f08d681f246bb60e31696714b7d9b4104cc97dfbb7eed34a78e18c19fdd"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/platform-constraints.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/platform-constraints.md",
+      "bytes": 1755,
+      "sha256": "3d6cf24d7692889b86af68ad03a9fd3d927d92943e171458c3bfdeebd0f5e1a2"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/platform-surface-matrix.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/platform-surface-matrix.md",
+      "bytes": 10471,
+      "sha256": "e13acbdc80f5f739d48e3187ca1c306541c78ccb620af6df3753f4a955c6a610"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/pro-filmmaking-standards.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/pro-filmmaking-standards.md",
+      "bytes": 4441,
+      "sha256": "cf66cdff1438ddd59e0d361e41685196964018f47fd6d7da3fbb3e09fd2f9a90"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/progressive-disclosure.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/progressive-disclosure.md",
+      "bytes": 3365,
+      "sha256": "524c41c12677a4f438bcd811e589d3ff623c5cc9ec02cf51429f5f0d37b2f0c5"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/prompt-compiler.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/prompt-compiler.md",
+      "bytes": 4292,
+      "sha256": "e97c337f8817780f21275a1ec4dcd0944556218042b8d062a8c9f407d491a299"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/prompt-examples.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/prompt-examples.md",
+      "bytes": 13526,
+      "sha256": "72687b1891e2daf71ea6482a7b60342d26a10ddf89e2684993d2cf0c09c19153"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/quick-ref.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/quick-ref.md",
+      "bytes": 2465,
+      "sha256": "2bedb30e9da778f8bf557e92024bc14ac2df6f44711cb32ccc86d4ecc125c3fb"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/reference-transfer-contract.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/reference-transfer-contract.md",
+      "bytes": 1887,
+      "sha256": "f8523b810f7be505c6cd978cdafe2313f8ab5a179ad9b707c401d2dfc1f4f252"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/reference-workflow.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/reference-workflow.md",
+      "bytes": 5894,
+      "sha256": "d07be861f246882c61c941d7c1e2b929975ef1fb8299a624fe85cc2577408857"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/research-2026-05-30.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/research-2026-05-30.md",
+      "bytes": 6542,
+      "sha256": "46e668847f8be69c89f43c79d52bb699d95439f481275c59de97882b8cff9289"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/retake-protocol.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/retake-protocol.md",
+      "bytes": 4316,
+      "sha256": "c85ec247c18d27ff0ce69eaeb05504fb33d306283e377847e5ef06bf05ee7183"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/sequence-project-state.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/sequence-project-state.md",
+      "bytes": 7062,
+      "sha256": "fb6bcbd9cee2fceaa0d209ea8b9cf212cb7111b39534189ee77b565976642a64"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/sequence-worked-trace.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/sequence-worked-trace.md",
+      "bytes": 6493,
+      "sha256": "c6b0ed8381d1b308f0199d549648f42cd4c890f8b5b0abf63870bb779eada98a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/shot-list-continuity.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/shot-list-continuity.md",
+      "bytes": 4116,
+      "sha256": "b5198924d1b1f236860be3568c9e55069f0da4f4a80b3ba3f03e6dc9a8899061"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/source-registry.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/source-registry.md",
+      "bytes": 14978,
+      "sha256": "12216f69f940de1fc08a6ba67b50b228029564353623523911bc4d8b89125eaa"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/storytelling-framework.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/storytelling-framework.md",
+      "bytes": 2412,
+      "sha256": "658099155a600b755da852db13aef7bcd295f1e09f804f041f7f102f8a3398b1"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/subtitles-localization.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/subtitles-localization.md",
+      "bytes": 2974,
+      "sha256": "25d63be0c09cc28841503a02c0077d4db20c8fbdd38306d32b1d4061c326e04b"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/surface-prompt-profiles.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/surface-prompt-profiles.md",
+      "bytes": 1296,
+      "sha256": "125133c4f1a00fa8a7e51aaae974e7023d1de609b76708a8d906fef66f97569f"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/sync-budget-protocol.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/sync-budget-protocol.md",
+      "bytes": 5240,
+      "sha256": "f82fce4aff59b8801d465ba9e3ce5561dece8d76ab0463ed5144a5d7eb17231b"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/vocab/en.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/vocab/en.md",
+      "bytes": 7045,
+      "sha256": "aef3415f952474e00c7f5d2d555979140151d71e37d78d5658c002a43bb1f4cb"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/vocab/es.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/vocab/es.md",
+      "bytes": 6590,
+      "sha256": "d5bdc96283d012ba0ae6ffd015a86840dd06264a751bd7811bda660281ada693"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/vocab/ja.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/vocab/ja.md",
+      "bytes": 15065,
+      "sha256": "4bfcce33fcec3c7215650d10fb8b16b564a3c57c36b35f23d5e478e4779b5c87"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/vocab/ko.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/vocab/ko.md",
+      "bytes": 14147,
+      "sha256": "fa7822d8261892d634c2a0709d5042718d8707dcae4f44e76fbc706670942fa9"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/vocab/ru.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/vocab/ru.md",
+      "bytes": 10241,
+      "sha256": "6fbb427cc5fa85c1df3d7f6469fce1018d3b4538d7d59248ccd7dcbf542ade76"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "references/vocab/zh.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/references/vocab/zh.md",
+      "bytes": 13401,
+      "sha256": "51eda1c3ed115f7ec5b9adf7d07941d0e5b00dfe427aadf658d7161af0889b01"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "requirements-validation.lock",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/requirements-validation.lock",
+      "bytes": 2774,
+      "sha256": "5c417cdc3968bc785c5d33b601f49ce6841e012b10c4425d2cb2b6dd4b617a5c"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "schemas/clip-contract.schema.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/schemas/clip-contract.schema.json",
+      "bytes": 1732,
+      "sha256": "02590a5112d218577c79f57c4331016dd23cdcb7378799e328cc9f07fe952684"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "schemas/generation-run.schema.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/schemas/generation-run.schema.json",
+      "bytes": 936,
+      "sha256": "b48cc7c2cd7f30406c80561a93d3a28449834ccbf2374546013edb2a0fedb92e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "schemas/project-state.schema.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/schemas/project-state.schema.json",
+      "bytes": 6141,
+      "sha256": "2f16f9fdb9bc31812c69ba76796ccf94975b4f1a8ffefadd9fc356e0d918227d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "schemas/prompt-spec.schema.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/schemas/prompt-spec.schema.json",
+      "bytes": 1387,
+      "sha256": "b7fea59647e2c6b5739f8938896bfe64e6a6b344a55286b064795f678d74c102"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "schemas/take-review.schema.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/schemas/take-review.schema.json",
+      "bytes": 1512,
+      "sha256": "965cee4c6c6893e50ed5c282b06ae949cc14aa46a8b1b7f6402a495f84efc70d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/behavior_contract_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/behavior_contract_check.py",
+      "bytes": 2848,
+      "sha256": "7fd09732c08e0d9f53647eabf7ddacf8c14b1acb33b8fad3156c1570fcb21f94"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/build_hero.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/build_hero.py",
+      "bytes": 7095,
+      "sha256": "72e2df952050648f7125de65e8a63da24989197b49d98a96a4b6d8fa2fdf629e"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/build_masthead_outlines.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/build_masthead_outlines.py",
+      "bytes": 6484,
+      "sha256": "6609f20eb6875b585d12a8267995e8560978d07e250d3c8c976317f7cac8b716"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/content_audit.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/content_audit.py",
+      "bytes": 3564,
+      "sha256": "40680952e6f876c0eeffdbb834ab77267d256f78d352cc577763efa1ac083379"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/continuity_chain_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/continuity_chain_check.py",
+      "bytes": 4211,
+      "sha256": "18686fcca4bf984b28b1e1addc5f5f149262ec74eba80deadc51e96b6a899fb0"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/design_audit.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/design_audit.py",
+      "bytes": 8105,
+      "sha256": "bad5ad9579ef0ab15aae16002216762b3cb3081b8ad746e0525a6b592eb0bd9d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/eval_run.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/eval_run.py",
+      "bytes": 11467,
+      "sha256": "70ee669e866539912dfc803f4d01ba6e216a4c3ba74cb6bb5ebdb5bda0c863fb"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/eval_schema_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/eval_schema_check.py",
+      "bytes": 6836,
+      "sha256": "7ec17db8edb059f2280197aef13813a0ed869a82cb71907278c03e4db8fa2b69"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/extract_last_frame.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/extract_last_frame.py",
+      "bytes": 7181,
+      "sha256": "70da39a3607ff90dff312db3e79e9815df296727d525952c6ba94c0f87cbf52f"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/generation_run_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/generation_run_check.py",
+      "bytes": 2895,
+      "sha256": "b2daf106f167022c692fe9a794da9dfa345ac0c8ae67c7231b1f4ca02ae86561"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/install_codex_skill.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/install_codex_skill.py",
+      "bytes": 5539,
+      "sha256": "d2aa7d76a0419f956839e8cb6f2c9c62f79cf68b0d94fd083b620b6ed0ba9e44"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/project_state_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/project_state_check.py",
+      "bytes": 12385,
+      "sha256": "8576c3250a7e33a2b2a8195547b720d52a149640efec5795052c92436523bc02"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/prompt_architecture_stress.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/prompt_architecture_stress.py",
+      "bytes": 15632,
+      "sha256": "37ca765e95764ec5543d2c863e6a83712b7ff1bd4363cba1ac5b35c448eb8967"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/prompt_lint.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/prompt_lint.py",
+      "bytes": 3371,
+      "sha256": "6691c3698bc91294e4e7c645ea2000f682b764758b3cfd7b3e3c83e9f2251f5a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/schema_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/schema_check.py",
+      "bytes": 5319,
+      "sha256": "5df0892c5c97e5e1421ad9d82b7aa6a9d395b15e33eb75a11ae3c732a6d04099"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/sequence_eval_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/sequence_eval_check.py",
+      "bytes": 4197,
+      "sha256": "6d9920a5a8f5664f4cf42c600c6c046949eff71e65cde7b876c29258ac1e22cf"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/source_registry_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/source_registry_check.py",
+      "bytes": 6751,
+      "sha256": "e214b157dec773304729a1c17002bee233cf7a788c8e759168c71dceaa7bddec"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/validate_skills.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/validate_skills.py",
+      "bytes": 15386,
+      "sha256": "88603129a054af9055f243906ede32dccf2e5558425e2e9a6b2dfcb05c3e03f5"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "scripts/vocab_schema_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/scripts/vocab_schema_check.py",
+      "bytes": 3501,
+      "sha256": "af4698bbef5159ba2adc38d2d387da1f68625deb72a0ef7fd316c057be1e0b03"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "SECURITY.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/SECURITY.md",
+      "bytes": 5260,
+      "sha256": "53d429ee3b7bb3973ef6adbec01e1848f112b4f7377827b624245355c149e7c5"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/SKILL.md",
+      "bytes": 18915,
+      "sha256": "14848ee01e91a4935a66ab83ac6370e5ec3a9a9fd6468a9281ce70998401675f"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-antislop/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-antislop/SKILL.md",
+      "bytes": 4242,
+      "sha256": "3f65b39b4130670e7a6ab542ddfbea21d4ee38186369c803b4cfe4d691971a9a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-audio/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-audio/SKILL.md",
+      "bytes": 4738,
+      "sha256": "06d9a87745f6132b6132761388a343ba0fb8b6554658308b4aff7417c43b7087"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-camera/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-camera/SKILL.md",
+      "bytes": 4651,
+      "sha256": "4d23c7faeb2025c939fe698737168fdd7f4e38aefc03a01d36a26b846bc15092"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-characters/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-characters/SKILL.md",
+      "bytes": 4690,
+      "sha256": "036883758dc718bef5b60c11618196e32ddc0d01ce221efcc249bee24c79166a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-continuation/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-continuation/SKILL.md",
+      "bytes": 5781,
+      "sha256": "b9ef8d076efc4ada6f4d55d7e1d5834140fdb51a5b89cc4c64799b1bb497cb8b"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-copyright/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-copyright/SKILL.md",
+      "bytes": 3362,
+      "sha256": "783c8cd2831333d787ee26c8794bb4c677100abed91fef3529ff4bc6979d61d6"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-examples-ja/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-examples-ja/SKILL.md",
+      "bytes": 4004,
+      "sha256": "707217274b6f82c8e841e9aa716484137f653797d75dd5422926b23cb013a2d8"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-examples-ko/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-examples-ko/SKILL.md",
+      "bytes": 4039,
+      "sha256": "b2e5aee5f2d2fed43fc40e045aa130a5e2717db0f03a0650f0cbed221eab8cad"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-examples-zh/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-examples-zh/SKILL.md",
+      "bytes": 4519,
+      "sha256": "0ca4afc614c7d5f44eb784ceedbe13eef7996967e1228a6aa1ed4fc1ad1bf7ac"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-filter/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-filter/SKILL.md",
+      "bytes": 4052,
+      "sha256": "1787342640eb8a2afc1789922a29f794503d8589cc8650918be365aced29e3d5"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-interview/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-interview/SKILL.md",
+      "bytes": 15028,
+      "sha256": "e3f0c99d2b339ec826e2c2d4395d6a5cd864eed79190ddb528be1d0843647126"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-interview-short/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-interview-short/SKILL.md",
+      "bytes": 3917,
+      "sha256": "ab7ee16d4aeb773ad5fa12b826c1e683082cd837947b65a47951c13d7d07e7ff"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-lighting/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-lighting/SKILL.md",
+      "bytes": 3985,
+      "sha256": "76472d8f0dee271faaca9bc9fb3ad5a236e2e619f3205f7a01af1235b5e29079"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-motion/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-motion/SKILL.md",
+      "bytes": 4835,
+      "sha256": "d216369a947726c7da0bca0c4a40ef75dfe63471b496a1a17567cb4f86b62515"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-pipeline/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-pipeline/SKILL.md",
+      "bytes": 3509,
+      "sha256": "026a5a4d3873352628485e172d95c9362b41f262734a7507f9aa66ada987f9e1"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-prompt/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-prompt/SKILL.md",
+      "bytes": 7890,
+      "sha256": "6e37f1cd3a93b66b74048c979baf42765240239a83c04e1c0675b8a031c28364"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-prompt-short/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-prompt-short/SKILL.md",
+      "bytes": 2964,
+      "sha256": "2adbea09b90f3cb2f44a1317453f6ec7db45d7875ef3d6b59e99a607dea43fca"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-recipes/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-recipes/SKILL.md",
+      "bytes": 5403,
+      "sha256": "8687cf055e986be6238d246274f5a486e47abd90b07c2d4775acd54445b902e3"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-sequence/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-sequence/SKILL.md",
+      "bytes": 7960,
+      "sha256": "8923e396b56a864984c96ad3c710a94e63135e0f01fac0eb2a6dbe416cc46921"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-style/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-style/SKILL.md",
+      "bytes": 4575,
+      "sha256": "ef5ac7ce1cc78b91369bc57562c9cf3ff8e8b41814a1af067b68345614ff57a4"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-troubleshoot/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-troubleshoot/SKILL.md",
+      "bytes": 6150,
+      "sha256": "8a323e0f435c292ef10075ada57ec3d4152b1b80da7aa2239ac96ae8144a6c14"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-vfx/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-vfx/SKILL.md",
+      "bytes": 2891,
+      "sha256": "2e8751a1d10914c8d15ffa5f9dad4958d58b18c8c5e5bcc3bff40243b19e6a63"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-vocab-en/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-vocab-en/SKILL.md",
+      "bytes": 3631,
+      "sha256": "dbe2c5e5c9be2874446a1d9bbdfd79a9414d05a67f59f4e43e11e83f6ba40489"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-vocab-es/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-vocab-es/SKILL.md",
+      "bytes": 2465,
+      "sha256": "fa863656ae2486064cd7634864e98166953dcef991cb72eea374efe73ce5d691"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-vocab-ja/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-vocab-ja/SKILL.md",
+      "bytes": 2978,
+      "sha256": "96122b7824385f4512b0ac5608b42072010e9f3c175a46fff79c68ee6d12705a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-vocab-ko/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-vocab-ko/SKILL.md",
+      "bytes": 2907,
+      "sha256": "3cbbb0ef868fdd2ef0f2100651b96839136a73502af8044b16dc532a33070f40"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-vocab-ru/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-vocab-ru/SKILL.md",
+      "bytes": 3793,
+      "sha256": "dde0782080f6fea113dbb429d05769d4d4406b6ac48ae4b828f3268d59c6adae"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "skills/seedance-vocab-zh/SKILL.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/skills/seedance-vocab-zh/SKILL.md",
+      "bytes": 3120,
+      "sha256": "a62520bd2c7c8dc0d3af7282f0ebdb8cba05dd0eb10e03f1b9ffd1e89d58d7db"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_behavior_contract.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_behavior_contract.py",
+      "bytes": 586,
+      "sha256": "0f08db9439a1ab75d2f2a5c86812930a349e9b8355c2ce976a44213985fb3342"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_build_hero.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_build_hero.py",
+      "bytes": 7173,
+      "sha256": "691f3cfcd3afa43a48f6159a451a9e3d423dec2a12c538d867b408a057ab52fa"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_continuity_chain.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_continuity_chain.py",
+      "bytes": 590,
+      "sha256": "6b76eb1e4ec64fddc059b7d4e95e56143c660ccfe3ee262ea44e8bbb7542b9f2"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_generation_run_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_generation_run_check.py",
+      "bytes": 584,
+      "sha256": "ac7cfae67eaf07ec55a470673444d7e90e29c784d2f98ce456023fd04eec7dcb"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_install_payload.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_install_payload.py",
+      "bytes": 6977,
+      "sha256": "d71a28c98df8bf3e8d89bdc353082237b062f70fb1f980004e8359561bf10aec"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_project_state.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_project_state.py",
+      "bytes": 581,
+      "sha256": "7128fe759cc60bf19aafdc4088dca123d9c6f838fa5de44ff38ce2cb0f8e068c"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_prompt_architecture_stress.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_prompt_architecture_stress.py",
+      "bytes": 4296,
+      "sha256": "1a3dfea31ac6ef3a54d2b16fc35b6f8cecd48975989d44bd70fe588be5b05d11"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_prompt_lint.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_prompt_lint.py",
+      "bytes": 589,
+      "sha256": "484c23e7bfdce6db7987139d9d28695293baa7d5cc09797b8219651cc5d02368"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_schema_check.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_schema_check.py",
+      "bytes": 5263,
+      "sha256": "e3e75c0bac850c3e4d27c3a8f95e46ccc51a70d16e1a428f8961bda6cc959d5a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_sequence_eval.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_sequence_eval.py",
+      "bytes": 570,
+      "sha256": "03403de53e34081db2226dfc8f3312892832f510ec6de9b118a9e8cbde6e6a87"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_source_registry_freshness.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_source_registry_freshness.py",
+      "bytes": 4587,
+      "sha256": "2512e99ef25de40cc384fda45dbe40f655306e1efb241367c53ce27a6ffa6384"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "tests/test_validate_skills_bytecode.py",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/tests/test_validate_skills_bytecode.py",
+      "bytes": 2866,
+      "sha256": "442a61231695a05d190eecd0170048db28d1838c0be5231795ad722e3c6fb20a"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "V6_SEQUENCE_PROMPT_COMPILER_MANIFEST.md",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/V6_SEQUENCE_PROMPT_COMPILER_MANIFEST.md",
+      "bytes": 6640,
+      "sha256": "faf2de9bc989c7238fe2ae447c46bc99bdb6940707789dd68107998e8e01a59d"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "validation/fixtures/generation-run.valid.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/validation/fixtures/generation-run.valid.json",
+      "bytes": 472,
+      "sha256": "996e38d1d93ebd01b0afe5935e2cd7f24ec1dde0a5e9080ca22cf9bf491e8bd9"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "validation/fixtures/prompt-spec.valid.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/validation/fixtures/prompt-spec.valid.json",
+      "bytes": 1121,
+      "sha256": "9ca43416869c6e591b38d2eda703b0301d74453801f0915083063de0497b7ffa"
+    },
+    {
+      "source_group": "seedance-20",
+      "source_relative": "validation/schema-instances.json",
+      "backup_path": "video-generation/seedance-2.0/seedance-20/validation/schema-instances.json",
+      "bytes": 1059,
+      "sha256": "e901450a8ee33f9bf30a2b4b72e52870bcf2c3b4f421db63387b652682a76482"
+    },
+    {
+      "source_group": "sd25-pe",
+      "source_relative": "SKILL.md",
+      "backup_path": "video-generation/seedance-2.5/sd25-pe/SKILL.md",
+      "bytes": 69727,
+      "sha256": "ee04557ba9a1c9f5517b574e24fc73d0022b22254373074db4c11f3d0635ea57"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "agents/openai.yaml",
+      "backup_path": "video-generation/directing/storyboard-director-sd25/agents/openai.yaml",
+      "bytes": 206,
+      "sha256": "baa24bdb3a3800d976de7c88595166138f6610a29d1b237758e86430aec5f992"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "references/director-pass.md",
+      "backup_path": "video-generation/directing/storyboard-director-sd25/references/director-pass.md",
+      "bytes": 3278,
+      "sha256": "708652a18863b5ff5137e25b88bce949855b33b1285095e8bebe502524e72690"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "references/example-output.md",
+      "backup_path": "video-generation/directing/storyboard-director-sd25/references/example-output.md",
+      "bytes": 5135,
+      "sha256": "e0bf6511bc2c55b395b4ae62f312dae622387d718f85b4fd546acbe626e9f679"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "references/output-structure.md",
+      "backup_path": "video-generation/directing/storyboard-director-sd25/references/output-structure.md",
+      "bytes": 3095,
+      "sha256": "5ca3354e026f2adb81e84af62a139b859d806f7c85065605f85dfc17fc041e38"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "SKILL.md",
+      "backup_path": "video-generation/directing/storyboard-director-sd25/SKILL.md",
+      "bytes": 9502,
+      "sha256": "be51a2d2e55cea5b327df5f4999ccddc0ce7e86707b9c4b0edcfd0f78bbee45a"
+    },
+    {
+      "source_group": "universal-seedance-director",
+      "source_relative": "SKILL.md",
+      "backup_path": "video-generation/directing/universal-seedance-director/SKILL.md",
+      "bytes": 56114,
+      "sha256": "844979be941ea7cd550487b44c4513e335376db34db7d1a2adf2b2e71772c93f"
+    },
+    {
+      "source_group": "cinematic-director-realism",
+      "source_relative": "SKILL.md",
+      "backup_path": "video-generation/directing/cinematic-director-realism/SKILL.md",
+      "bytes": 75021,
+      "sha256": "ada4fae2d6095bd011a18af26550b7d34e98123d3c183bbf883181c488565b23"
+    },
+    {
+      "source_group": "cinematic-continuity-director",
+      "source_relative": "11.7SKILL.md",
+      "backup_path": "video-generation/directing/cinematic-continuity-director/11.7SKILL.md",
+      "bytes": 10720,
+      "sha256": "dc20252b9d755a0dc4445ab40b4da48f9b876b0adf6b4c75886f5342d3f0e86a"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "agents/openai.yaml",
+      "backup_path": "video-generation/snapshots/installed/storyboard-director-sd25/agents/openai.yaml",
+      "bytes": 206,
+      "sha256": "baa24bdb3a3800d976de7c88595166138f6610a29d1b237758e86430aec5f992"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "references/director-pass.md",
+      "backup_path": "video-generation/snapshots/installed/storyboard-director-sd25/references/director-pass.md",
+      "bytes": 2945,
+      "sha256": "f1aa18d52a5468d8c8187b467355620bb60e89d3b442afb045b0223bd0c5f18c"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "references/example-output.md",
+      "backup_path": "video-generation/snapshots/installed/storyboard-director-sd25/references/example-output.md",
+      "bytes": 4948,
+      "sha256": "5b5f0ff439e6e3f733154c59ebb25c6b745e11635d30b16b087113d727cdad1d"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "references/output-structure.md",
+      "backup_path": "video-generation/snapshots/installed/storyboard-director-sd25/references/output-structure.md",
+      "bytes": 2716,
+      "sha256": "e2831977bbad3eb24d76c4f15e12f764fa0ff53a46328ca210523c0c6764aeba"
+    },
+    {
+      "source_group": "storyboard-director-sd25",
+      "source_relative": "SKILL.md",
+      "backup_path": "video-generation/snapshots/installed/storyboard-director-sd25/SKILL.md",
+      "bytes": 8836,
+      "sha256": "949b8a512f8b44b83a1991314dc7b5c8125392d2112f8d383cf41378dce55691"
+    },
+    {
+      "source_group": "standalone",
+      "source_relative": "分镜导演与Seedance2.5网页版通用Skill.md",
+      "backup_path": "video-generation/snapshots/standalone/分镜导演与Seedance2.5网页版通用Skill.md",
+      "bytes": 19633,
+      "sha256": "1e5471de9e0badbb5e851b44c9a3add13a4ee8a79b948dcddb9400d4f4cfb6a7"
+    },
+    {
+      "source_group": "standalone",
+      "source_relative": "影视提示词写实与微表情优化_Skill.md",
+      "backup_path": "video-generation/snapshots/standalone/影视提示词写实与微表情优化_Skill.md",
+      "bytes": 12248,
+      "sha256": "acfebe19bc7dbaccbd950e5a34b610b80d7d9833be56309bc4959f6693d10ffe"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "视频生成 · Seedance"
+  short_description: "统一管理 Seedance 2.0、2.5 与导演分镜技能，按需求加载专项规则"
+policy:
+  allow_implicit_invocation: true
